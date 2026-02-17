@@ -1,0 +1,41 @@
+# Site Settings
+title: "ChargeActive"
+description: >-
+  Track battery health and get notified when to charge or remove from charger.
+  Monitor your battery with smart notifications and historical data.
+baseurl: ""
+url: "https://charge.thelaboratory.cc"
+timezone: UTC
+
+# Theme
+theme: minima
+
+# Build settings
+markdown: kramdown
+highlighter: rouge
+permalink: /:year/:month/:day/:title/
+
+# Performance optimizations
+future: false
+incremental: true
+
+# Plugins
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+# SEO and Social
+author: "TFP Laboratory"
+github_username: stirlo
+
+# Exclude files
+exclude:
+  - README.md
+  - LICENSE
+  - .gitignore
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+  - "*.zip"
